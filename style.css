@@ -2,6 +2,13 @@
     padding: 0%;
     margin: 0%;
 }
+/* Har section ko snap point bana */
+.intro_page,
+.education_page,
+.skill_page {
+    scroll-snap-align: start;
+    scroll-margin-top: 0px;
+}
 body {
     font-family: 'Poppins', sans-serif;
   }
@@ -65,36 +72,293 @@ h3 {
 #dev {
     font-size: 50px;
 }
-/* skill_page */
-.skill_page{
-    padding-top: 50px;
-    padding-bottom: 400px;
-    align-items: center;
-    text-align: center;
-}
-.skill_2 h1{
-    text-align: center;
-    font-size: 40px;
-}
-.icons img{
-    width: 10px;
-    height: 10px;
-}
-.skills{
-    height: 600px;
-    padding-top: 40px;
-    padding-bottom: 40px;
-    background-color: rgb(233, 238, 243);
-    margin-top: 40px;
-    display: flex;
-    gap: 120px;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-.skills div {
+/* ===================== */
+/* EDUCATION */
+/* ===================== */
 
-    background-color: #f2f2f2;
-    padding: 10px 20px;
+.education_page{
+    padding: 60px 0;
+    text-align:center;
+}
+
+.education_triangle{
+    display:grid;
+    height: 540px;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-top:40px;
+    justify-items:center;
+    padding:40px 0;
+    background:#e9eef3;
+}
+
+/* Top */
+.edu_card.top{
+    grid-column:1/3;
+    background:#dfe9f3;
+    transform:scale(1.05);
+}
+
+/* Left & Right */
+.edu_card.left{
+    grid-column:1;
+}
+
+.edu_card.right{
+    grid-column:2;
+}
+
+/* Card common */
+.edu_card {
+    background:#f2f2f2;
+    padding:30px;
+    border-radius:12px;
+    width:260px;
+
+    display: flex;                 /* 👈 add */
+    flex-direction: column;
+    align-items: center;           /* 👈 center horizontally */
+    justify-content: center;       /* 👈 center vertically */
+    text-align: center;
+
+    gap: 8px;                      /* 👈 spacing between text */
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+.edu_card:hover{
+    transform:translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.status{
+    display:inline-block;
+    margin-top:10px;
+    padding:5px 12px;
+    background:#4caf50;
+    color:white;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.cgpa{
+    margin-top:12px;
+    font-weight:bold;
+}
+
+/* ===================== */
+/* SKILLS */
+/* ===================== */
+
+.skill_page {
+    margin-top: 60px;
+    padding: 40px 0;
+    text-align: center;
+    background: white;
+}
+
+.skills {
+    background: #e9eef3;
+    margin-top: 40px;
+    padding: 50px 20px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+
+    justify-items: center;
+}
+
+/* SKILL BOX */
+.skills div {
+    width: 195px;
+    height: 140px;
+
+    background: #f2f2f2;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* HOVER */
+.skills div:hover {
+    transform: translateY(-10px);
+    background: #dfe9f3;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* ICON */
+.skills i {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+/* TEXT */
+.skills h3 {
+    font-size: 15px;
+}
+
+/* ===================== */
+/* PROJECTS */
+/* ===================== */
+
+/* ===================== */
+/* PROJECT SECTION */
+/* ===================== */
+
+.project_page {
+    padding: 60px 0;
+    text-align: center;
+    background: white;
+}
+
+.project_page h1 {
+    font-size: 60px;
+    margin-bottom: 40px;
+}
+
+/* FULL WIDTH BACKGROUND */
+.projects {
+    background: linear-gradient(135deg, #e9eef3, #dde5ec);
+    padding: 70px 20px;
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* ===================== */
+/* PROJECT CARD */
+/* ===================== */
+
+.project_card {
+    width: 320px;
+    min-height: 420px;
+
+    background: rgba(255, 255, 255, 0.7);  /* glass feel */
+    backdrop-filter: blur(10px);
+
+    padding: 25px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    text-align: left;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT 🔥 */
+.project_card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+.project_card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPTION */
+.project_card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+/* LIST */
+.project_card ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.project_card ul li {
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* ===================== */
+/* BUTTONS */
+/* ===================== */
+
+.project_btns {
+    margin-top: auto;
+}
+
+.project_btns a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 8px 16px;
+
+    background: linear-gradient(45deg, black, #444);
+    color: white;
+
+    text-decoration: none;
     border-radius: 8px;
-    border-color: black;
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.project_btns a:hover {
+    background: linear-gradient(45deg, #222, #666);
+    transform: scale(1.05);
+}
+
+.footer {
+    background: #e9eef3;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: black;
+}
+
+.social-links {
+    margin: 15px 0;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #07053f;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #fff;
+}
+
+.footer .copyright {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #aaa;
 }

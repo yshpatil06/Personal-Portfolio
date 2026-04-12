@@ -4,87 +4,232 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yash Patil - Portfolio</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
+
 <body>
-    <header>
-        <nav>
-            <div class="header">
-                <div class="header_name">
-                    <h1>I'm Yash</h1>
-                </div>
-                <div class="header_menu">
-                    <a href="#">About</a>
-                    <a href="#">Skills</a>
-                    <a href="#">Education</a>
-                    <a href="#">Project</a>
-                    <a href="#">Contact</a>
-                </div>
+
+<header>
+    <nav>
+        <div class="header">
+            <div class="header_name">
+                <h1>I'm Yash</h1>
             </div>
-        </nav>
-    </header>
-    <main>
-        <div class="intro_page">
-            <div class="intro_img">
-                <!-- <img src="yash_protfolio3-removebg-preview.png" alt="yash"> -->
-            </div>
-            <div class="intro_summary">
-                <h3>Hello, I'm</h3>
-                <h1>Yash Patil</h1>
-                <h3 id="dev">Full Stack Developer</h3>
+
+            <div class="header_menu">
+                <a href="#">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Project</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
             </div>
         </div>
-        <!-- skill page -->
-            <div class="skill_page">
-                    <div class="title">
-                        <h1>My Skills</h1>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores.</p>
-                    </div>
-                    <div class="skills">
-                        <div>
-                            <i style="font-size: 100px; color: rgb(210, 27, 17);" class="fa-brands fa-java"></i>
-                           <h3>Java</h3>
-                        </div>
-                        <div>
-                            <h3>Javascript</h3>
-                         </div>
-                         <div >
-                            <h3>React</h3>
-                         </div>
-                         <div>
-                            <h3>Html</h3>
-                         </div>
-                         <div>
-                            <h3>Css</h3>
-                         </div>
-                         <div>
-                            <h3>C++</h3>
-                         </div>
-                         <div>
-                            <h3>SQL</h3>
-                         </div>
-                         <div>
-                            <h3>Git</h3>
-                         </div>
-                         <div>
-                            <h3>Github</h3>
-                         </div>
-                         <div>
-                            <h3>dsa</h3>
-                         </div>
-                         <div>
-                            <h3>OOP</h3>
-                         </div>
-                         <div>
-                            <h3>DBMS</h3>
-                         </div>
-                         <div>
-                            <h3>Computer Network</h3>
-                         </div>
-                    </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- INTRO -->
+<div class="intro_page" id="intro">
+    <div class="intro_summary">
+        <h3>Hello, I'm</h3>
+        <h1>Yash Patil</h1>
+        <h3 id="dev">Full Stack Developer</h3>
+    </div>
+</div>
+
+<!-- SKILLS -->
+<div class="skill_page" id="skills">
+    <h1>My Skills</h1>
+
+    <div class="skills">
+
+        <div>
+            <i class="fa-brands fa-java"></i>
+            <h3>Java</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-react"></i>
+            <h3>React</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-code"></i>
+            <h3>C++</h3>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-database"></i>
+            <h3>SQL</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-git-alt"></i>
+            <h3>Git</h3>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-brain"></i>
+            <h3>DSA</h3>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-cubes"></i>
+            <h3>OOP</h3>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-server"></i>
+            <h3>DBMS</h3>
+        </div>
+
+    </div>
+</div>
+<!-- PROJECTS -->
+<div class="project_page" id="projects">
+    <h1>My Projects</h1>
+
+    <div class="projects">
+
+        <!-- Project 1 -->
+        <div class="project_card">
+            <h2>AI Resume Builder</h2>
+            <p>
+                Developed a professional Resume Builder web application that allows users 
+                to create, customize, and download resumes easily. Designed with a focus 
+                on clean UI and real-world usability.
+            </p>
+            
+            <ul>
+                <li>Dynamic resume generation with user input</li>
+                <li>Responsive design for all devices</li>
+                <li>Download resume as PDF</li>
+                <li>Clean and user-friendly UI/UX</li>
+                <li>Structured layout using Flexbox & Grid</li>
+            </ul>
+        
+            <div class="project_btns">
+                <a href="#">Live Demo</a>
+                <a href="#">GitHub</a>
             </div>
-    </main>
-    
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project_card">
+            <h2>Career Guidance System</h2>
+            <p>
+                Built a Career Guidance web application that helps users discover suitable 
+                career paths based on their interests and preferences. The system suggests 
+                personalized career options with a user-friendly interface.
+            </p>
+            
+            <ul>
+                <li>Suggests careers based on user interests</li>
+                <li>Interactive questionnaire for better recommendations</li>
+                <li>Clean and responsive UI design</li>
+                <li>Improved decision-making for students</li>
+                <li>Structured logic implementation for recommendations</li>
+            </ul>
+        
+            <div class="project_btns">
+                <a href="#">Live Demo</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project_card">
+            <h2>To-Do App</h2>
+            <p>Task management application using JavaScript.</p>
+
+            <ul>
+                <li>Learned DOM manipulation</li>
+                <li>Handled user input & events</li>
+                <li>Improved problem-solving logic</li>
+            </ul>
+
+            <div class="project_btns">
+                <a href="#">Live</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- EDUCATION -->
+<div class="education_page" id="education">
+    <h1>My Education</h1>
+
+    <div class="education_triangle">
+
+        <!-- BTECH -->
+        <div class="edu_card top">
+            <h2>B.Tech (Computer Engineering)</h2>
+            <p>SPPU University</p>
+            <span class="status">Pursuing (2023 - 2027)</span>
+            <h4 class="cgpa">Current CGPA: 8.17</h4>
+        </div>
+
+        <!-- 12th -->
+        <div class="edu_card left">
+            <h2>12th (Science)</h2>
+            <p>Maharashtra Board</p>
+            <span>2021 - 2023</span>
+        </div>
+
+        <!-- 10th -->
+        <div class="edu_card right">
+            <h2>10th</h2>
+            <p>Maharashtra Board</p>
+            <span>2020</span>
+        </div>
+
+    </div>
+</div>
+<!-- Contact details -->
+<footer class="footer" id="contact">
+    <div class="footer-content">
+        <h2>Contact Me</h2>
+
+        <a href="mailto:patilyash7038@gmail.com" style="color: black; text-decoration: none;">Email: patilyash7038@gmail.com</a><br>
+        <a href="tel:9028539296" style="color: black; text-decoration: none;">Phone: +91 9028539296</a>
+
+        <div class="social-links">
+            <a href="https://github.com/yshpatil06" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BQ1pvvSjTQMKsVHPvFB6Y0Q%3D%3D" target="_blank">LinkedIn</a>
+        </div>
+
+        <p class="copyright">© 2026 Yash Patil | All Rights Reserved</p>
+    </div>
+</footer>
+
+</main>
+
 </body>
 </html>
